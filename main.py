@@ -7,6 +7,7 @@ own matching bowls and have a 401(k).
 
 import os
 
+# Second pass: the 401(k) closer sells a lifestyle, not just a recipe.
 ENTRY = (
     'Drain the broth and stir in a spoon of peanut butter: instant glossy dan dan noodles that taste like you own matching bowls and have a 401(k).'
 )
