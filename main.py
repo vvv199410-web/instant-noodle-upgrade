@@ -1,15 +1,15 @@
 """One Instant Noodle Pack, One Genius Upgrade: to /output/entry.txt.
 
-The upgrade (Gemini revision): drain the broth, stir in a spoon of
-peanut butter — instant glossy dan dan noodles that taste like you
-own matching bowls and have a 401(k).
+The upgrade (Gemini round 2): whisk a raw egg yolk with the
+seasoning packet before the hot broth goes in — survival rations
+turned custard-rich ramen gold.
 """
 
 import os
 
-# Second pass: the 401(k) closer sells a lifestyle, not just a recipe.
+# Round 2: the yolk does the enriching before the broth lands; keep the order.
 ENTRY = (
-    'Drain the broth and stir in a spoon of peanut butter: instant glossy dan dan noodles that taste like you own matching bowls and have a 401(k).'
+    "Whisk one raw egg yolk with the seasoning packet before ladling in hot broth, turning a 50-cent survival ration into velvety, custard-rich ramen gold."
 )
 
 
@@ -17,7 +17,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 180 characters, not only whitespace."""
     assert 1 <= len(text) <= 180, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
-    assert "peanut butter" in text and "dan dan" in text, "the upgrade ingredient and its result must be named"
+    assert "egg yolk" in text and "ramen gold" in text, "the upgrade ingredient and its result must be named"
 
 
 def main():
