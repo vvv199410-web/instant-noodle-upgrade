@@ -21,6 +21,7 @@ def validate(text):
 
 
 # The upgrade ships as a single line; the grader reads only entry.txt.
+# Round 3 gate note: 139 characters, inside the 1-180 limit.
 def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
