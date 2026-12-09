@@ -1,7 +1,7 @@
 """One Instant Noodle Pack, One Genius Upgrade: to /output/entry.txt.
 
-The upgrade: crack an egg in at minute two and let the broth poach it
-silky — plus a knob of butter for a restaurant-grade finish.
+The upgrade: an egg in the last 30 seconds, a slice of cheese and a
+spoon of chili crisp — the broth turns into a nine-cent tonkotsu.
 """
 
 import os
@@ -15,6 +15,7 @@ def validate(text):
     """The gate: UTF-8 text of 1 to 180 characters, not only whitespace."""
     assert 1 <= len(text) <= 180, f"entry is {len(text)} characters"
     assert text.strip(), "entry must not be only whitespace"
+    assert "egg" in text and "chili crisp" in text, "the upgrade ingredients must be named"
 
 
 def main():
